@@ -20,7 +20,7 @@
     "web3-utils": "^1.7.5"
   },
   "devDependencies": {
-    "@certusone/wormhole-sdk": "^0.4.5",
+    "@certusone/wormhole-sdk": "^0.10.18",
     "@types/elliptic": "^6.4.14",
     "@types/jest": "^26.0.14",
     "@types/node": "^16.11.9",
@@ -28,7 +28,7 @@
     "@typescript-eslint/eslint-plugin": "^5.12.1",
     "@typescript-eslint/parser": "^5.12.1",
     "eslint": "^8.9.0",
-    "ethers": "^5.6.9",
+    "ethers": "^5.8.0",
     "jest": "^26.6.0",
     "ts-jest": "^26.5.6",
     "ts-node": "^10.4.0",
